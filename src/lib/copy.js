@@ -36,15 +36,6 @@ export const copy = {
       stars: 5,
     },
     ctaPrimary: { label: 'Objednat e-knihu (PDF)', sub: 'nejvýhodněji, obratem na váš e-mail' },
-    ctaSecondary: { label: 'Objednat tištěnou knihu', sub: 's doručením po ČR' },
-    ctaTertiary: { label: 'Objednat tištěnou knihu', sub: 's doručením do zahraničí' },
-    noteRich: [
-      { t: 'Tištěná kniha obsahuje úplně stejné recepty jako e-knihy díl 1 až 4 (' },
-      { t: 'celkem 141 receptů', b: true },
-      { t: '). Recepty z e-knih díl 5 a 6 (' },
-      { t: '61 zbrusu nových receptů', b: true },
-      { t: ') jsou dostupné pouze v digitální podobě.' },
-    ],
     pricePerRecipe: { pre: 'Vychází to jen na', amount: '1,40 Kč', post: 'za recept' },
     book: {
       title: 'Pomalý hrnec',
@@ -152,7 +143,7 @@ export const copy = {
     heading: 'Konec každodenní otázky: "Co mám sakra dneska vařit?"',
     subheading: 'Taky to znáte?',
     paragraphs: [
-      'Hodiny projíždíte internet a hledáte ten dokonalý recept do pomaláče... myslíte si, že jste konečně narazili na poklad, a výsledek? Voda bez chuti, co vypadá jako amarouny.',
+      'Hodiny projíždíte internet a hledáte ten dokonalý recept do pomaláče... myslíte si, že jste konečně narazili na poklad, a výsledek? Voda bez chuti, která vypadá jak z nemocniční jídelny.',
       'Nejste v tom sami!',
       'Ale jde to i jinak.',
     ],
@@ -186,8 +177,50 @@ export const copy = {
     categories: [
       'Křehké a šťavnaté hovězí',
       'Překvapivě luxusní polévky',
-      'Útulná domácí jídla jako krémová rizota, ale i skvělé těstoviny, kuřecí a ryby',
+      'Hřejivá domácí jídla jako krémová rizota, ale i skvělé těstoviny, kuřecí a ryby',
     ],
+  },
+
+  bonuses: {
+    eyebrow: 'Bonusy k objednávce',
+    heading: '5 bonusů zdarma ke každé kuchařce',
+    subheading: 'Abyste se do vaření pustili hned a bez zbytečného přemýšlení, přidávám ke knize ještě tohle:',
+    freeWord: 'ZDARMA',
+    items: [
+      {
+        tag: 'Bonus 1',
+        title: 'Jídelníček na celé 4 týdny',
+        text: '28 večeří naplánovaných den po dni. Konec věčné otázky „co dneska uvařím?" — stačí se podívat do plánu a jdete vařit.',
+        value: '349 Kč',
+      },
+      {
+        tag: 'Bonus 2',
+        title: 'Nákupní seznamy hotové za vás',
+        text: 'Ke každému týdnu přehledný seznam, seřazený rovnou podle regálů v obchodě. Projdete supermarket rychle a na nic nezapomenete.',
+        value: '249 Kč',
+      },
+      {
+        tag: 'Bonus 3',
+        title: 'Průvodce „Nikdy víc vodové a bez chuti"',
+        text: 'Jasná tabulka časů pro nízký i vysoký stupeň, jednoduchá pravidla a návod, jak si na pomalý hrnec přizpůsobíte úplně jakýkoli recept.',
+        value: '299 Kč',
+      },
+      {
+        tag: 'Bonus 4',
+        title: 'Uvařte jednou, jezte celý týden',
+        text: 'Kompletní návod na předvaření a mražení. Navaříte si dopředu a večeři pak máte na stole za pár minut.',
+        value: '249 Kč',
+      },
+      {
+        tag: 'Bonus 5',
+        title: 'Bonusová sbírka: dezerty z pomalého hrnce',
+        text: 'Přes 25 receptů na sladké tečky, které hrnec zvládne za vás — od krémových pudinků po vláčné koláče.',
+        value: '349 Kč',
+      },
+    ],
+    totalLabel: 'Hodnota všech bonusů dohromady',
+    totalValue: '1 495 Kč',
+    freeLine: 'Dnes máte všech 5 bonusů ZDARMA',
   },
 
   socialReviews: {
